@@ -34,15 +34,5 @@ Projekt	Was ich dabei gelernt habe
 🛒 Cart Quantity	Zustand verwalten, Berechnungen
 🌳 Document Object Model	Webseiten per JavaScript verändern
 <!-- Tipp: Lade diese Projekte als eigene Repositories hoch und verlinke sie in der Spalte links. --> </details>
-🔭 Aktuell
-🔨 Ich baue EduShareLOG.de und suche die ersten Mitglieder
-🌱 Ich vertiefe JavaScript und lerne sauberes Arbeiten mit Git
-🎯 Ich suche ein duales Studium Informatik (B.Sc.)
-💬 Frag mich gern nach meinen Projekten
-📊 GitHub in Zahlen
-<div align="center"> <img height="170" src="https://github-readme-stats.vercel.app/api?username=DEIN-USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=false" alt="GitHub Stats" /> <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DEIN-USERNAME&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" /> </div>
-<div align="center">
-
-<i>„Wer baut, lernt am meisten.“</i>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" alt="Footer" /> </div>
