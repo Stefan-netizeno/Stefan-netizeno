@@ -2,6 +2,8 @@
 
 <a href="https://edusharelog.de"><img src="https://img.shields.io/badge/🚀_EduShareLOG-Zur_Webseite-36BCF7?style=for-the-badge" alt="EduShareLOG"/></a> <a href="[LINK ZU DEINEM PORTFOLIO]"><img src="https://img.shields.io/badge/🌐_Portfolio-Ansehen-7C3AED?style=for-the-badge" alt="Portfolio"/></a> <a href="./Lebenslauf_Stefan.pdf"><img src="https://img.shields.io/badge/📄_Lebenslauf-Download_(PDF)-10B981?style=for-the-badge" alt="Lebenslauf"/></a> <a href="mailto:[DEINE-PROJEKT-E-MAIL]"><img src="https://img.shields.io/badge/✉️_Kontakt-E--Mail-F59E0B?style=for-the-badge" alt="Kontakt"/></a>
 
+<img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
+
 </div> <br/>
 👋 Über mich
 
