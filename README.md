@@ -33,9 +33,8 @@ Show Image Show Image Show Image Show Image Show Image Show Image Show Image
 Kleine Projekte, mit denen ich Schritt für Schritt die Grundlagen vertieft habe:
 
 Projekt	Was ich dabei gelernt habe
-🪨 Rock-Paper-Scissors	Logik, Funktionen, Zufall
-🛒 Cart Quantity	Zustand verwalten, Berechnungen
-🌳 Document Object Model	Webseiten per JavaScript verändern
-<!-- Tipp: Lade diese Projekte als eigene Repositories hoch und verlinke sie in der Spalte links. --> </details>
+🪨 Rock-Paper-Scissors	Logik, Funktionen, Zufall <a href="(https://stefan-netizeno.github.io/Rock-Paper-Scissors/)">
+🛒 Cart Quantity	Zustand verwalten, Berechnungen <a href="(https://stefan-netizeno.github.io/Cart-Quantity/)">
+🌳 Document Object Model	Webseiten per JavaScript verändern <a href="(https://stefan-netizeno.github.io/DOM-Projects/)">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" alt="Footer" /> </div>
