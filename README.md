@@ -25,9 +25,9 @@ Ich bin Stefan, Schüler und leidenschaftlicher Bastler im Web. Mich begeistert,
 📚 Mein Lernweg
 <details> <summary><b>🎓 Zertifikate und Badges (zum Aufklappen)</b></summary> <br/>
 🏅 Webflow-Zertifikat: [Link oder Beschreibung]
-🥉 Newbie Badge
-💼 Freelance Badge
-🌐 Webflow Badge
+🥉  ![ Newbie Badge](Stefan-netizeno/Newbie Webflow)
+💼  ![💼 Freelance Badge](Stefan-netizeno/Freelance badge)
+🌐  ![🌐 Webflow Badgee](Stefan-netizeno/Webflow badge)
 </details> <details> <summary><b>💻 JavaScript-Übungen (zum Aufklappen)</b></summary> <br/>
 
 Kleine Projekte, mit denen ich Schritt für Schritt die Grundlagen vertieft habe:
@@ -38,3 +38,4 @@ Projekt	Was ich dabei gelernt habe
 🌳 Document Object Model	Webseiten per JavaScript verändern <a href="(https://stefan-netizeno.github.io/DOM-Projects/)"> 🔗 [Live Demo](https://stefan-netizeno.github.io/DOM-Projects/) · 💻 [Code](https://github.com/stefan-netizeno/DOM-Projects/)   <br/>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=100&section=footer" alt="Footer" /> </div>
+
