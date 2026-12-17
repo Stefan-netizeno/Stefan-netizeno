@@ -24,10 +24,10 @@ Ich bin Stefan, Schüler und leidenschaftlicher Bastler im Web. Mich begeistert,
 <table> <tr> <td width="33%" valign="top"> <h3>🎓 EduShareLOG.de</h3> <p><b>Lernplattform für die Oberstufe</b></p> <p>Schüler teilen Notizen, Zusammenfassungen und Übungsblätter. Lehrer können offizielle Prüfungen und Kursmaterial hochladen. Für Klasse 11 bis 13, alle Fächer, kostenlos.</p> <p>🟡 <i>Kurz vor dem Start, Features in Arbeit</i></p> <a href="https://edusharelog.de"><img src="https://img.shields.io/badge/Ansehen-→-36BCF7?style=flat-square" alt="Ansehen"/></a> </td> <td width="33%" valign="top"> <h3>💬 Schul-Chat-Plattform</h3> <p><b>Schulprojekt, Klasse 10</b></p> <p>Eine Chat-Webseite für die Schüler meiner Mittelstufe. Nachrichten können zwischen Schüler in ihren jeweiligen Jahrgängen in Echtzeit gesendet werden</p> <p>🧰 <i>JavaScript</i></p> <a href="[LINK ODER REPO]"><img src="https://img.shields.io/badge/Ansehen-→-7C3AED?style=flat-square" alt="Ansehen"/></a> </td> <td width="33%" valign="top"> <h3>🎨 Blender-Figuren</h3> <p><b>3D-Modelling</b></p> <p>Meine Spielwiese für Kreativität und räumliches Denken. Hier entstehen 3D-Figuren, die ich modelliere und rendere.</p> <p>🖼️ <i>Renderbilder im Ordner <code>/blender</code></i></p> <a href="./blender"><img src="https://img.shields.io/badge/Bilder-→-E87D0D?style=flat-square" alt="Bilder"/></a> </td> </tr> </table> <!-- Tipp: Lege einen Ordner "blender" in diesem Repo an und lade 2 bis 3 PNG/JPG-Renderbilder hoch. Die .blend-Datei selbst braucht hier niemand. -->
 📚 Mein Lernweg
 <details> <summary><b>🎓 Zertifikate und Badges (zum Aufklappen)</b></summary> <br/>
-🏅 Webflow-Zertifikat: [Link oder Beschreibung]
-🥉  ![ Newbie Badge](Stefan-netizeno/Newbie Webflow)
-💼  ![💼 Freelance Badge](Stefan-netizeno/Freelance badge)
-🌐  ![🌐 Webflow Badgee](Stefan-netizeno/Webflow badge)
+🏅 Webflow-Zertifikat:
+🥉  ![Newbie Badge](Stefan-netizeno/Newbie Webflow.png)
+💼  ![Freelance Badge](Stefan-netizeno/Freelance badge.png)
+🌐  ![Webflow Badgee](Stefan-netizeno/Webflow badge.png)
 </details> <details> <summary><b>💻 JavaScript-Übungen (zum Aufklappen)</b></summary> <br/>
 
 Kleine Projekte, mit denen ich Schritt für Schritt die Grundlagen vertieft habe:
