@@ -25,8 +25,8 @@ Ich bin Stefan, Schüler und leidenschaftlicher Bastler im Web. Mich begeistert,
 📚 Mein Lernweg
 <details> <summary><b>🎓 Zertifikate und Badges (zum Aufklappen)</b></summary> <br/>
 🏅 Webflow-Zertifikat:
-🥉  ![Newbie Badge](Stefan-netizeno/Newbie Webflow.png)
-💼  ![Freelance Badge](Stefan-netizeno/Freelance badge.png)
+🥉  ![Newbie Badge](Freelance badge.png)
+💼  ![Freelance Badge](Freelance badge.png)
 🌐  ![Webflow Badgee](Stefan-netizeno/Webflow badge.png)
 </details> <details> <summary><b>💻 JavaScript-Übungen (zum Aufklappen)</b></summary> <br/>
 
