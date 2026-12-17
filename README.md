@@ -3,7 +3,7 @@
 
 <!-- ========== BUTTONS ========== -->
 
-<a href="https://edusharelog.de"><img src="https://img.shields.io/badge/🚀_EduShareLOG-Zur_Webseite-36BCF7?style=for-the-badge" alt="EduShareLOG"/></a> <a href="[LINK ZU MEINEM PORTFOLIO NOCH IN ARBIT]"><img src="https://img.shields.io/badge/🌐_Portfolio-Ansehen-7C3AED?style=for-the-badge" alt="Portfolio"/></a> <a href="./Lebenslauf_Stefan.pdf"><img src="https://img.shields.io/badge/📄_Lebenslauf-Download_(PDF)-10B981?style=for-the-badge" alt="Lebenslauf"/></a> <a href="mailto:[entity.stefan@gmail.com]"><img src="https://img.shields.io/badge/✉️_Kontakt-E--Mail-F59E0B?style=for-the-badge" alt="Kontakt"/></a>
+<a href="[LINK ZU MEINEM PORTFOLIO NOCH IN ARBIT]"><img src="https://img.shields.io/badge/🌐_Portfolio-Ansehen-7C3AED?style=for-the-badge" alt="Portfolio"/></a> <a href="./Lebenslauf_Stefan.pdf"><img src="https://img.shields.io/badge/📄_Lebenslauf-Download_(PDF)-10B981?style=for-the-badge" alt="Lebenslauf"/></a> <a href="mailto:[entity.stefan@gmail.com]"><img src="https://img.shields.io/badge/✉️_Kontakt-E--Mail-F59E0B?style=for-the-badge" alt="Kontakt"/></a>
 
 <img align='right' src='https://user-images.githubusercontent.com/5713670/87202985-820dcb80-c2b6-11ea-9f56-7ec461c497c3.gif' width='200"'>
 
@@ -14,10 +14,10 @@ Ich bin Stefan, Schüler und leidenschaftlicher Bastler im Web. Mich begeistert,
 
 🎯 Mein Ziel: Ein (duales) Studium Informatik (B.Sc.), weil ich Theorie lernen und gleichzeitig echte Software in der Praxis mitgestalten will.
 
-🛠️ Meine Werkzeuge
+🛠️ mein letztes Werk
 <div align="center">
 
-Show Image Show Image Show Image Show Image Show Image Show Image Show Image
+<a href="https://edusharelog.de"><img src="https://img.shields.io/badge/🚀_EduShareLOG-Zur_Webseite-36BCF7?style=for-the-badge" alt="EduShareLOG"/></a> 
 
 <!-- Nur eingetragen, wasich wirklich benutzt habe. Ehrlichkeit schlägt eine lange Liste. --> </div>
 🚀 Meine Projekte
@@ -33,7 +33,7 @@ Show Image Show Image Show Image Show Image Show Image Show Image Show Image
 Kleine Projekte, mit denen ich Schritt für Schritt die Grundlagen vertieft habe:
 
 Projekt	Was ich dabei gelernt habe
-🪨 Rock-Paper-Scissors	Logik, Funktionen, Zufall <a href="(https://stefan-netizeno.github.io/Rock-Paper-Scissors/) 🔗 [Live Demo](https://stefan-netizeno.github.io/Rock-Paper-Scissors/) · 💻 [Code](https://github.com/stefan-netizeno/Rock-Paper-Scissors/) <br/>
+🪨 Rock-Paper-Scissors	Logik, Funktionen, Zufall <a href="((https://stefan-netizeno.github.io/Rock-Paper-Scissors/)"> 🔗 [Live Demo](https://stefan-netizeno.github.io/Rock-Paper-Scissors/) · 💻 [Code](https://github.com/stefan-netizeno/Rock-Paper-Scissors/) <br/>
 🛒 Cart Quantity	Zustand verwalten, Berechnungen <a href="(https://stefan-netizeno.github.io/Cart-Quantity/)"> 🔗 [Live Demo](https://stefan-netizeno.github.io/Cart-Quantity/) · 💻 [Code](https://github.com/stefan-netizeno/Cart-Quantity/)   <br/>
 🌳 Document Object Model	Webseiten per JavaScript verändern <a href="(https://stefan-netizeno.github.io/DOM-Projects/)"> 🔗 [Live Demo](https://stefan-netizeno.github.io/DOM-Projects/) · 💻 [Code](https://github.com/stefan-netizeno/DOM-Projects/)   <br/>
 
