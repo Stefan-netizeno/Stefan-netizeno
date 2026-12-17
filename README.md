@@ -1,5 +1,5 @@
 <!-- ============================================================ GitHub-Profil-README ============================================================ --> 
-<!-- ========== HEADER ========== --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=Hi%2C%20ich%20bin%20Stefan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Webentwicklung%20%C2%B7%20Kreativit%C3%A4t%20%C2%B7%20Neugier&descAlignY=60&descSize=18" alt="Header" /> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Ich+baue+Webseiten+f%C3%BCr+Entrepreneurs;Sch%C3%BCler+mit+Ziel%3A+IT+zu+Studieren;Aktuell%3A+Ich+baue+EduShareLOG.de;Ich+lerne+jeden+Tag+etwas+Neues" alt="Typing SVG" /> </a> <br/> 
+<!-- ========== HEADER ========== --> <div align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,18&height=220&section=header&text=Hi%2C%20ich%20bin%20Stefan&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Hello%20%C2%B7%20Github%C3%A4t%20%C2%B7%20World&descAlignY=60&descSize=18" alt="Header" /> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=36BCF7&center=true&vCenter=true&width=640&lines=Ich+baue+Webseiten+f%C3%BCr+als+Hobby;Sch%C3%BCler+mit+Ziel%3A+IT+zu+Studieren;Aktuell%3A+Ich+baue+EduShareLOG.de;Es+freut+mich+dich+wilkommen+zu+hei&#223en" alt="Typing SVG" /> </a> <br/> 
 
 <!-- ========== BUTTONS ========== -->
 
@@ -25,9 +25,9 @@ Ich bin Stefan, Schüler und leidenschaftlicher Bastler im Web. Mich begeistert,
 📚 Mein Lernweg
 <details> <summary><b>🎓 Zertifikate und Badges (zum Aufklappen)</b></summary> <br/>
 🏅 Webflow-Zertifikat:
-🥉  ![Newbie Badge]<img src="images/Newbie Webflow.png" alt="Forest image">
-💼  ![Freelance Badge](images/forest.jpg)
-🌐  ![Webflow Badgee](images/Webflow badge.png)
+🥉  ![Newbie Badge]<img src="images/Newbie Webflow.png" alt="Forest image" height=100px >
+💼  ![Freelance Badge]<img src="images/Freelance badge.png" alt="Forest image" height=100px >
+🌐  ![Webflow Badgee]<img src="images/Webflow badge.png" alt="Forest image" height=100px >
 </details> <details> <summary><b>💻 JavaScript-Übungen (zum Aufklappen)</b></summary> <br/>
 
 Kleine Projekte, mit denen ich Schritt für Schritt die Grundlagen vertieft habe:
